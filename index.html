@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Flex Layout</title>
+    <link href="index.css" rel="stylesheet" />
+</head>
+<body>
+    <input type="checkbox" name="colorMode" id="colorMode"/>
+    <div class="bodyContainer">
+        <div class="container">
+            <header class="header">
+                <div class="headerLogo">
+                    <img class="headerLogoSvg" src='data:image/svg+xml;charset=utf-8, %3Csvg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2048" height="2048"%3E%3Cdefs%3E%3CradialGradient xlink:href="%23a" id="b" cx="1038.3" cy="985.8" r="855.1" fx="1038.3" fy="985.8" gradientTransform="translate(-34 9)" gradientUnits="userSpaceOnUse" spreadMethod="pad"/%3E%3ClinearGradient id="a"%3E%3Cstop offset=".6" stop-color="%23368c46"/%3E%3Cstop offset=".9" stop-color="%2304450f"/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill="none" stroke="%23378d47"%3E%3Ccircle cx="1024.6" cy="1024.6" r="972.1" stroke-width="95.8" opacity=".1" style="mix-blend-mode:normal"/%3E%3Cpath stroke-width="100.1" d="M945 1994s-333-24-529-214m-84-77S88 1456 58 1156m-3-78S30 658 283 398m64-70S589 74 948 53m133-2s303 11 523 191m82 71s292 239 310 669m0 102c0 1-8 280-206 545m-71 77s-214 264-639 289"/%3E%3C/g%3E%3Cpath fill="url(%23b)" d="M1550 1770a406586 406586 0 0 0-503-268l-23-12-6 3a152756 152756 0 0 1-534 279c-1 0 21-133 50-299l51-303c0-2-85-86-218-218L149 737l303-44 303-43 21-45a185754 185754 0 0 1 251-506l135 276c108 223 134 275 136 276a42546 42546 0 0 0 603 90l-8 8a11368 11368 0 0 0-232 226 58095 58095 0 0 1-189 186l-9 9 22 133a9151697 9151697 0 0 0 79 474l-14-7z"/%3E%3C/svg%3E' />
+                </div>
+                <h1 class="rainbow headerText">Colour Printer</h1>
+                <label for="colorMode" class="colorSwitchLabel"></label>
+            </header>
+
+            <main>
+                <div class="flex-container">
+                    <aside class="sidebar">
+                        <h2>Links</h2>
+                        <ul class="linkList">
+                            <li><span class="linkIcon blueskyLink"></span><a href="https://bsky.app/profile/2haloes.uk">Bluesky</a></li>
+                            <li><span class="linkIcon tumblrLink"></span><a href="https://www.tumblr.com/colourprinter">Tumblr</a></li>
+                            <li><span class="linkIcon youtubeLink"></span><a href="https://www.youtube.com/@ColourPrinter">Youtube</a></li>
+                            <li><span class="linkIcon youtubeLink"></span><a href="https://www.youtube.com/@ColourPrinterVods">Youtube Stream VoDs</a></li>
+                            <li><span class="linkIcon twitchLink"></span><a href="https://www.twitch.tv/colour_printer">Twitch</a></li>
+                        </ul>
+                    </aside>
+
+                    <section class="main-content">
+                        <h2>Bio</h2>
+                        <p>Hey, I'm Colour Printer, I print in many different colour, just look at my name at the top!</p>
+                        <p>I'm an amateur artist, graphic designer(?), streamer, game player. I'm questionably human with questionably human tastes!</p>
+                        <p>In terms of streaming, I do indie stuff exclusively, I like weird, mindbending stuff and just wanna have a good time with the <s>poor poor</s> indie games!</p>
+                        <p>Give me your indie turn based RPGs and toxic gay VNs now and no one has to get hurt</p>
+                        <p>I <b>love</b> cartoons, gimmie My Little Pony, Netflix She-Ra, Adventure Time, The Owl House, Amphibia, Gravity Falls... <i>This continues for a long time, maybe it's best that it stops here</i></p>
+                    </section>
+                </div>
+                <div class="flex-container">
+                    <section class="main-content">
+                        <h2>Info</h2>
+                        <ul class="info-list">
+                            <li><b>Name:</b> Colour Printer</li>
+                            <li><b>Nicknames:</b> CPrinter, ColourP, not a full abbreviation please</li>
+                            <li><b>Pronouns:</b> They/Them</li>
+                            <li><b>Content type:</b> Video game streaming, art, writing(?)</li>
+                        </ul>
+                    </section>
+                </div>
+            </main>
+
+            <footer>
+                <p>Site created by Colour Printer</p>
+                <p>Sun and Moon icons created by <a href="https://github.com/visualcrossing">Visual Cross Corporation</a>, licensed under LGPL</p>
+                <p>Website link icons created by <a href="https://fontawesome.com">FontAwesome</a>, licensed under CC-BY-4.0</p>
+                <p>All images have been run through the <a href="https://github.com/svg/svgo">SVGO tool</a> to reduce file size</p>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
